@@ -4,9 +4,8 @@ Fiz essa calculadora para praticar o que venho estudando de desenvolvimento web 
 
 O código e o visual do projeto foram baseados no tutorial do canal **AsmrProg**:
 
-* Vídeo que usei: [ASMR Programming - Calculator App Coding - No Talking](https://youtube.com)
-* Código original: [100 Days of JavaScript no GitHub](https://github.com)
-* Canal do criador: [AsmrProg no YouTube](https://youtube.com)
+* Vídeo que usei: [ASMR Programming - Calculator App Coding - No Talking]([https://youtube.com](https://www.youtube.com/watch?v=sBJmRD7kNTk))
+* Canal do criador: [AsmrProg no YouTube]([https://youtube.com](https://www.youtube.com/@AsmrProg))
 
 🛠️ Tecnologias que pratiquei
 
